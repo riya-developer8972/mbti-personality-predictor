@@ -1,0 +1,12 @@
+flask
+numpy
+scikit-learn
+plotly
+matplotlib
+seaborn
+pandas
+bs4
+wordcloud
+scipy
+nltk
+xgboost
